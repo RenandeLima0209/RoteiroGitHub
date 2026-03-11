@@ -1,3 +1,4 @@
 Criando o projeto
 Escrevendo agora a segunda linha( passo 1)
 Escrevendo agora na terceira linha(passo 6)
+Eu tinha escrevido mais linhas so que sumiu do nada.(passo 26)
